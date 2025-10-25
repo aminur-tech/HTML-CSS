@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>keyframe</title>
+    <style>
+        body{
+           justify-items: center;
+           margin: 0 auto;
+        }
+        @keyframes ping-pong {
+            from{
+                left: 0;
+            }
+            to{
+                left: 300px;
+                background-color: red;
+            }    
+            
+        }
+
+        @keyframes bounce {
+            0%{
+                left: 0px;
+                top: 0px;
+
+            }
+            25%{
+                left: 200px;
+                top: 300px;
+                background-color: red;
+
+            }
+            50%{
+                left: 400px;
+                top:0px;
+                background-color: yellow;
+
+            }
+            100%{
+                left: 700px;
+                top: 300px;
+                background-color: chocolate;
+
+            }
+            
+        }
+
+        .strge{
+            width: 800px;
+            height: 400px;
+            background-color: green;
+        }
+        .ball{
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: yellow;
+            position: relative;
+            top: 100px;
+            /* animation: ping-pong 8s ease-in 2s infinite alternate ; */
+            animation: bounce 8s ease-in 2s infinite alternate ;
+        }
+    </style>
+</head>
+<body>
+    <div class="strge">
+        <div class="ball"></div>
+
+    </div>
+</body>
+</html>

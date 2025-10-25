@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform and translate and transition</title>
+    <style>
+        .box , .item{
+            border: 1px solid rgb(10, 12, 12);
+            width: 400px;
+            height: 400px;
+        }
+        .box{
+            background-color: aqua;
+        }
+        .item{
+            background-color: blueviolet;
+        }
+
+        .item:hover{
+            transform: rotate(45deg) translateX(200px) ;
+        }
+
+        /* transition */
+        .transition{
+            margin-top: 100px;
+        }
+      .boss{
+        margin: 10px;
+        width: 200px;
+        height: 200px;
+        background-color: chartreuse;
+        /* transition: width 5s linear 2s , background-color 4s ease-in 2s;     property name /duration /easing function/ delay */
+        transition: transform 3s ease-in;
+
+      }
+      .boss:hover{
+        /* width: 1000px;
+        background-color: red; */
+        transform: rotate(45deg) scale(1.5);
+
+      }
+
+
+    </style>
+</head>
+<body>
+    <div class="box-container">
+    <div class="box">
+        <div class="item"></div>
+    </div>
+    <div class="box">
+        <div class="item"></div>
+    </div>
+    <div class="box">
+        <div class="item"></div>
+    </div>
+    </div>
+
+   <div class="transition">
+     <div class="boss"></div>
+    <div class="boss"></div>
+    <div class="boss"></div>
+   </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+body{
+    max-width: 1030px;
+    background-color: rgba(255, 99, 71, 0.168);
+    margin: 0 auto;
+ 
+}
+.card-section{
+    text-align: center;
+}
+
+.card-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+   text-align: left;
+    width: 300px;
+    border: 2px solid lightseagreen;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(56, 26, 85, 0.319);
+}
+.card:hover{
+   background-color: burlywood;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+.card button{
+    cursor: pointer;
+    background-color: aqua;
+
+}

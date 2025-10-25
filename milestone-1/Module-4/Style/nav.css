@@ -1,0 +1,14 @@
+nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+
+}
+li a{
+    text-decoration: none;
+}
+ li a:hover{
+    color: rgb(28, 220, 69);
+    text-decoration: underline;
+   
+ }

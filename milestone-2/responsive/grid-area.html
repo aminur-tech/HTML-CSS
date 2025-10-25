@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid area</title>
+    <style>
+        header, .nav, .main, .sidebar, .advertice, .footer{
+            background-color: bisque;
+            border: 2px solid blueviolet;
+            border-radius: 5px;
+        }
+        header{
+            grid-area: header;
+        }
+        .nav{
+            grid-area: nav;
+        }
+        .main{
+            grid-area: main;
+        }
+        .sidebar{
+            grid-area: sidebar;
+        }
+        .advertice{
+            grid-area: advertice;
+        }
+        .footer{
+            grid-area: footer
+        }
+        .container{
+            display: grid;
+            gap: 10px;
+            grid-template-areas: 
+            "header header header header"
+            "nav main main sidebar"
+            "nav main main advertice"
+            "footer footer footer footer"
+            ;
+        }
+
+        @media screen and (max-width:575px) {
+             .container{
+            display: grid;
+            gap: 10px;
+            grid-template-areas: 
+            "header"
+            "nav"
+            "main"
+            "sidebar"
+            "advertice"
+            "footer"
+            ;
+        }
+            
+        }
+
+
+    </style>
+</head>
+<body class="container">
+    <header>
+        <div>
+            <h3>the header is beautiful </h3>
+        </div>
+    </header>
+   
+        <nav class="nav">
+            <li><a href="">nav-1</a></li>
+            <li><a href="">nav-2</a></li>
+            <li><a href="">nav-3</a></li>
+        </nav>
+
+        <main> <div class="main">
+         <article><h3>this is main</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo id delectus autem optio, nulla quae architecto ipsa eum laboriosam facere iusto dolores corporis quas fugiat voluptatum. A dolor natus molestias.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore nobis expedita reprehenderit doloremque, omnis magni itaque magnam consectetur id aperiam veritatis corporis cumque quos quo, illum recusandae rerum asperiores nulla.</p></article>
+        <article>
+            <h3>this is main section</h3><p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eaque corporis mollitia animi? Ipsum modi omnis dolorum aliquid placeat? Quae est tempora ducimus. Amet molestias, repellat magnam iste quos voluptas esse.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum ex molestiae itaque ab nisi eligendi dolorem doloremque totam debitis, aliquam commodi fuga minus. Corrupti corporis excepturi maxime blanditiis. Dolor, perferendis?</p></article>
+       </div>
+    </main>
+
+      <aside>
+         <div class="sidebar">
+        <h2>sidebar</h2>
+       </div>
+       <div class="advertice">
+        <h2>advertice</h2>
+       </div>
+      </aside>
+
+    <footer class="footer">
+        <h2>footer</h2>
+    </footer>
+</body>
+</html>

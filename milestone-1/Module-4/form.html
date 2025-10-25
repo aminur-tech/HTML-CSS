@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a form</title>
+    <style>
+      
+        form .Data label{
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+    <link rel="stylesheet" href="Style/nav.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+               <!-- li*5>a -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">From</a></li>
+                <li><a href="flex.html">flex</a></li>
+                <li><a href="flex-2.html">flex-2</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+        <h2>Admition form of Satkhira Polytechnic</h2>
+        <form>
+        <fieldset class="Data">
+            <legend>Fill The Information</legend>
+                <label for="name">Name:</label>
+                <input type="text" name="" id="name">
+
+                <label for="phone">Phone:</label>
+                <input type="number" name="" id="phone">
+
+                <label for="email">Email</label>
+                <input type="email" name="" id="email">   
+        </fieldset>
+        <br>
+        <fieldset>
+        <legend>Choose your department</legend>
+        <input type="radio" name="department" id="CST">
+        <label for="CST">CST</label>
+
+        <input type="radio" name="department" id="EEE">
+        <label for="EEE">EEE</label>
+
+        <input type="radio" name="department" id="Cvil">
+        <label for="Cvil">Cvil</label>
+
+        <input type="radio" name="department" id="MT">
+        <label for="MTT">MT</label>
+
+       </fieldset>
+       <br>
+       <fieldset>
+        <legend>Your Hobby</legend>
+        <input type="checkbox" name="hobby`" id="Design">
+        <label for="Design">Design</label>
+
+        <input type="checkbox" name="hobby" id="Writting">
+        <label for="Writting">Writting</label>
+
+        <input type="checkbox" name="hobby" id="Reading">
+        <label for="Reading">Reading</label>
+       </fieldset>
+       <br>
+        <fieldset>
+            <legend>Extra info</legend>
+            <textarea cols="40" rows="4" name="" id=""></textarea>
+        </fieldset>
+
+       <input type="submit" value="submit">
+       <input type="reset" value="clear">
+        </form>
+        </section>
+    <footer>
+
+    </footer>
+</body>
+</html>

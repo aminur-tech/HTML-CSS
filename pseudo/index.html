@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo</title>
+</head>
+<style>
+    .boss{
+        width: 1270px;
+        margin: 0 auto;
+        
+    }
+
+    h1::before{
+     content: 'start: ';
+     color: red;
+     font-size: 10px;
+     background-color: yellow;
+        }
+     h1::after{
+        content: ".pdf";
+        font-size: 10px;
+        background-color: yellow;
+     }    
+
+
+    
+    input:focus{
+        color: aqua;
+
+    }
+
+    a:visited{
+        color: brown;
+    }
+
+    /* ul li:nth-child(2n){
+        text-decoration: none;
+        color: aqua;
+        cursor: pointer;
+    } */
+      ul li:nth-child(2n){
+        color: blue;
+        cursor: pointer;
+    }
+
+    p::selection{
+        background-color: yellow;
+    }
+
+    p::first-letter{
+        size: 30px;
+    }
+
+    p::first-line{
+        background-color: blueviolet;
+    }
+
+    button{
+        background-color: aqua;
+        width: 100px;
+        border-radius: 5px;
+        padding: 10px;
+    }
+
+
+</style>
+<body class="boss">
+    <h1>pseudo class</h1>
+     
+    <input type="text"><br>
+    <input type="text"><br>
+    <input type="text"><br>
+    <input type="text"><br>
+
+    <a href="https://www.google.com/">google</a>
+    <a href="https://www.figma.com/files/team/1524056189085085743/recents-and-sharing?fuid=1524056186276278089">figma</a>
+
+    <ul>
+        <li>mango</li>
+        <li>banana</li>
+        <li>Dalim</li>
+        <li>jali</li>
+        <li>chrect</li>
+        <li>apple</li>
+
+    </ul>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit nihil, asperiores corporis vero molestias tenetur sequi suscipit. Distinctio minima, corporis vero laboriosam cumque voluptate quos aliquid, praesentium, doloribus est dolores.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At quibusdam molestias modi sint a eum beatae blanditiis. Minus, suscipit velit necessitatibus culpa ducimus nihil ut qui quaerat assumenda repellendus ex?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus deserunt nihil sunt expedita iusto sapiente, animi sed non consequuntur corrupti eligendi eveniet quo in recusandae? Iusto repudiandae rerum aliquam corporis.</p>
+
+    <button onclick="welcome()"> shop now</button>
+
+    <script>
+        // window.alert("welcome to my website")
+        function welcome(){
+            alert("50% discount")
+        }
+
+    </script>
+
+
+
+
+
+
+</body>
+</html>
